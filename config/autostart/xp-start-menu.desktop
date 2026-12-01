@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Windows XP Start Menu Daemon
+Exec=/home/pon4ikisdonut/.local/bin/xp-start-menu.py --daemon
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

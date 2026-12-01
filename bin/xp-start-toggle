@@ -1,0 +1,10 @@
+#!/usr/bin/python3 -S
+import os, socket, subprocess
+sock = f"/tmp/xp-start-menu-{os.getuid()}.sock"
+try:
+    s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+    s.connect(sock)
+    s.sendall(b"toggle")
+    s.close()
+except Exception:
+    subprocess.Popen(["/home/pon4ikisdonut/.local/bin/xp-start-menu.py"], start_new_session=True)

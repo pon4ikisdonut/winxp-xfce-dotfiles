@@ -1,0 +1,5 @@
+Command=/home/pon4ikisdonut/.local/bin/xp-start-btn.sh
+UseLabel=0
+Text=
+UpdatePeriod=3600000
+Font=Tahoma 9
